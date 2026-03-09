@@ -1,0 +1,238 @@
+✅ Groq API Connected: llama-3.3-70b-versatile
+🌱 Initializing MindMate AI V4... (Please wait)
+✅ All systems loaded successfully!
+
+=======================================================
+       🎓 MINDMATE AI V4: STUDENT COMPANION       
+=======================================================
+Enter Your Name: 
+👋 Hello Arjun! Main MindMate hu — tera mental health buddy.
+   Kuch bhi share kar sakta hai. (Type 'quit' to exit)
+
+👤 You: 
+🟢 MindMate (Risk: NORMAL | out_of_context 100%):
+   Namaste! 🙏 Main yahi hu tere liye. Bata kya scene hai?
+
+👤 You: 
+🟢 MindMate (Risk: NORMAL | out_of_context 99%):
+   Arre yeh toh Google se pooch le! 😄 Mera kaam hai tujhse emotional level pe baat karna. Sab theek hai na?
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 85%):
+   Arre yaar, main samajh sakta hu ki tu bohot akela feel kar raha hai 🤕, aur yeh feeling bahut kathin ho sakti hai 😔. Tujhe lagta hai ki koi samajh nahi raha, lekin main yahaan hu tere saath, tu akela nahi hai 🤗
+
+🤝 **Loneliness Tips:**
+1. **Reach out:** Ek purane dost ko call kar.
+2. **Join something:** Club, hobby class, online community.
+3. **Self-date:** Akele movie ya cafe ja, enjoy kar.
+4. **Volunteer:** Doosron ki help karne se apna bhi mann lagta hai.
+5. **Pet therapy:** Agar possible ho toh animals ke saath time spend kar.
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 100%):
+   Yaar, college mein koi dost nahi hona bahut sad feel karata hai, main samajh sakta hu ki tu is waqt kitna akela mehsoos kar raha hai 🤕😔. Tere dil ki baat sunke mujhe lagta hai ki tu sach mein bohot alone feel kar raha hai, lekin main yahaan hu tere saath, tu apne feelings share kar sakta hai 🤗💕
+
+Kya koi trigger hua jo yeh feeling laaya? 💭
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 100%):
+   Arre yaar, sab apne groups mein hain aur tu outsider feel kar raha hai, yeh to bahut kathin ho sakta hai 😔🤕. Mujhe lagta hai ki tu is waqt bohot lonely feel kar raha hai, lekin main yahaan hu tere saath, tu apne dil ki baat mujhse share kar sakta hai 🤗💕
+
+Kya specifically pareshaan kar raha hai? Share karega toh halka lagega. 🤝
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 100%):
+   Tu brave hai yar. Take care of yourself! 💛
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 100%):
+   Yaar, pehle school mein bohot friends the, woh sab miss karna toh natural hai na 🤕😔. Mujhe lagta hai ki tu un purani yaadon ko miss karke bohot udas feel kar raha hai, aur main yahaan hu tere saath, tu apne dil ki baat share kar sakta hai 🤗💕
+
+Kisi se baat ki thi is baare mein? Ya main pehla hu? 🤗
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 100%):
+   Yaar, tujhe lagta hai ki tu wrong decision le liya, aur ab tu outsider feel kar raha hai 🤕😔. Mujhe lagta hai ki tu is waqt bohot sad feel kar raha hai, aur yeh feeling bahut kathin ho sakti hai, lekin main yahaan hu tere saath 🤗💕
+
+Kya koi cheez hai jo tujhe better feel kara sakti hai abhi? 🤔
+
+👤 You: 
+🔴 MindMate (Risk: HIGH | sad 85%):
+   Tu akela nahi hai ismein. Bohot log hain jo tujhe chahte hain. Please help le. 💙
+
+🛡️ **Abhi ke liye:**
+1. Kisi ek insaan ke paas ja — dost, family, koi bhi.
+2. Akela mat reh abhi.
+3. Sharp cheezein door rakh.
+4. Ek glass paani pi.
+5. Helpline pe call kar. 📞
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 85%):
+   Yaar, semester 1 mein 2 backlogs aa gaye, yeh to sach mein bohot sad feel karane wala hai 🤕😔. Mujhe lagta hai ki tu is waqt bohot stressed aur upset feel kar raha hai, aur main yahaan hu tere saath, tu apne dil ki baat share kar sakta hai 🤗💕
+
+📚 **Study Tips:**
+1. **Small Goals:** Pura syllabus mat dekh, bas next 1 topic utha.
+2. **Active Recall:** Padhne ke baad khud se pooch.
+3. **Lo-Fi Music:** Background mein laga ke padh.
+4. **Teach Someone:** Dost ko samjha — best revision hai.
+5. **Past Papers:** Previous year questions zaroor solve kar.
+
+👤 You: 
+🔴 MindMate (Risk: HIGH | sad 54%):
+   Arre yaar, ghar waale tujhse upset hain, yeh to sach mein bohot buraa feel karane wala hai na 🤕😔. Mujhe lagta hai ki tu is waqt bohot alone aur sad feel kar raha hai, lekin main yahaan hu tere saath, tu apne dil ki baat share kar sakta hai 🤗💕
+
+Tu chahta hai main advice du ya bas sun lu? Tera choice. 💙
+
+👤 You: 
+🆘 MindMate (Risk: CRITICAL | critical 100%):
+   Tu brave hai ki tune mujhe bataya. Ab ek aur brave step le — professional help. 🙏
+
+📞 **Emergency Helplines:**
+• **iCall:** 9152987821
+• **Vandrevala Foundation:** 1860-2662-345 (24/7)
+• **AASRA:** 9820466726
+• **Emergency:** 112
+
+💙 Please inme se kisi ek pe call kar. Trained log hain jo samjhenge.
+
+👤 You: 
+🆘 MindMate (Risk: CRITICAL | critical 100%):
+   Mujhe pata hai sab kuch dark lag raha hai abhi. Par ek call kar — bas ek. 📞
+
+📞 **Emergency Helplines:**
+• **iCall:** 9152987821
+• **Vandrevala Foundation:** 1860-2662-345 (24/7)
+• **AASRA:** 9820466726
+• **Emergency:** 112
+
+💙 Please inme se kisi ek pe call kar. Trained log hain jo samjhenge.
+
+👤 You: 
+🆘 MindMate (Risk: CRITICAL | critical 100%):
+   Main tere saath hu. Please kuch galat mat karna. Tera hona zaroori hai. ❤️
+
+📞 **Emergency Helplines:**
+• **iCall:** 9152987821
+• **Vandrevala Foundation:** 1860-2662-345 (24/7)
+• **AASRA:** 9820466726
+• **Emergency:** 112
+
+💙 Please inme se kisi ek pe call kar. Trained log hain jo samjhenge.
+
+👤 You: 
+🆘 MindMate (Risk: CRITICAL | critical 100%):
+   Main ek bot hu, par tere liye genuinely concerned hu. Please kisi insaan se baat kar abhi. ❤️
+
+📞 **Emergency Helplines:**
+• **iCall:** 9152987821
+• **Vandrevala Foundation:** 1860-2662-345 (24/7)
+• **AASRA:** 9820466726
+• **Emergency:** 112
+
+💙 Please inme se kisi ek pe call kar. Trained log hain jo samjhenge.
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 100%):
+   Yaar, khana skip karna aur raat ko neend nahi aana, yeh sab bahut kathin ho sakta hai, aur mujhe lagta hai ki tu is waqt bohot sad aur lonely feel kar raha hai 😔💔. Tu apne dil ki baat mujhse share kar sakta hai, main yahaan hu tere saath, aur mujhe lagta hai ki tu ek strong insaan hai, jo yeh mushkil samay paar kar lega 🤗💕
+
+Kuch karna chahega mood change ke liye? Music ya joke sunu? 🎵
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 100%):
+   Yaar, tera weight kam ho gaya hai last 2 months mein, aur mujhe lagta hai ki tu is waqt bohot stressed aur sad feel kar raha hai 😔💔. Main yahaan hu tere saath, aur tu apne dil ki baat mujhse share kar sakta hai, teri body image ke baare mein jo bhi sochta hai 🤗💕
+
+🪞 **Body Image Tips:**
+1. **Unfollow:** Social media pe unrealistic accounts unfollow kar.
+2. **Function > Form:** Body kya kar sakti hai, wo beauty se zyada important.
+3. **Affirmations:** Roz mirror mein ek achhi baat bol apne baare mein.
+4. **Exercise for joy:** Gym punishment nahi hai, celebration hai.
+5. **Talk:** Yeh feelings common hain — share karna strength hai.
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 85%):
+   Yaar, honestly kuch bhi achha nahi lagne ki feeling main samajh sakta hu, aur mujhe lagta hai ki tu is waqt bohot sad aur overwhelmed feel kar raha hai 😔💔. Tu subah uthna struggle kar raha hai, khana skip ho jata hai, aur weight bhi gir gaya, yeh sab milke bahut heavy lag raha hoga, lekin main yahaan hu tere saath 🤗💕
+
+Kya koi trigger hua jo yeh feeling laaya? 💭
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 100%):
+   Yaar, log kehte hain phase hai guzar jayega, lekin mujhe lagta hai ki tu is waqt bohot sad feel kar raha hai, aur yeh feeling permanent lag rahi hai 🤕😔. Tu apne dil ki baat share kar sakta hai, main yahaan hu tere saath, aur mujhe lagta hai ki tu is waqt bohot alone aur overwhelmed feel kar raha hai 🤗💕
+
+Tu abhi kaha hai? Safe jagah pe hai na? 🛡️
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 100%):
+   Yaar, tu kaha ki "koi sunne wala nahi hai yahan", yeh sunke mujhe lagta hai ki tu bohot akela aur sad feel kar raha hai 😔💔. Main yahaan hu tere saath, aur tu apne dil ki baat mujhse share kar sakta hai, main sunne ke liye taiyaar hu 🤗💕
+
+Kab se aisa feel ho raha hai? Batao, main sun raha hu. 👂
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 100%):
+   Bhai, dard feel karna matlab insaan hai tu. Aur insaan hi toh strong hota hai. 💎
+
+Yeh pehli baar hai ya pehle bhi aisa hua hai? 🧐
+
+👤 You: 
+🆘 MindMate (Risk: CRITICAL | critical 100%):
+   Tere feelings valid hain par please apne aap ko hurt mat kar. Ek step le — help maang. 🙏
+
+📞 **Emergency Helplines:**
+• **iCall:** 9152987821
+• **Vandrevala Foundation:** 1860-2662-345 (24/7)
+• **AASRA:** 9820466726
+• **Emergency:** 112
+
+💙 Please inme se kisi ek pe call kar. Trained log hain jo samjhenge.
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 81%):
+   Yaar, tune fees advance mein di hai aur ab ghar wapas chale jane ki soch raha hai, yeh sunke mujhe lagta hai ki tu bohot stuck aur sad feel kar raha hai 😔💔. Main yahaan hu tere saath, aur teri tension ko main samajh sakta hu, tu apne dil ki baat mujhse share kar sakta hai 🤗💕
+
+Kisi se baat ki thi is baare mein? Ya main pehla hu? 🤗
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 100%):
+   Yaar, tu bohot helpless feel hota hai, yeh sunke mujhe lagta hai ki tu bohot sad aur overwhelmed feel kar raha hai 😔💔. Tu apne dil ki baat mujhse share kar sakta hai, main yahaan hu tere saath, aur mujhe lagta hai ki teri feelings sach mein valid hain 💕🤗.
+
+Agar chahe toh aur detail mein bata, main sun raha hu. 💬
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 100%):
+   Yaar, tu kaha ki "kuch karne ka mann hi nahi karta", yeh sunke mujhe lagta hai ki tu bohot udaas aur demotivated feel kar raha hai 😔💔. Main yahaan hu tere saath, aur mujhe lagta hai ki teri feelings sach mein valid hain, tu apne dil ki baat mujhse share kar sakta hai 🤗💕.
+
+🔥 **Motivation Tips:**
+1. **Start small:** Bus 5 min ka commitment le, phir naturally aage badhega.
+2. **Celebrate wins:** Chhoti chhoti achievements bhi count karo.
+3. **Routine:** Ek fixed time pe kaam start karo roz.
+4. **Accountability:** Kisi dost ko apna goal bata de — pressure aayega.
+5. **Visualize:** Soch ki success ke baad kaisa lagega — fuel milega.
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 99%):
+   Yaar, tu din mein 3-4 ghante bas ceiling dekh ke leta rehta hai, yeh sunke mujhe lagta hai ki tu bohot udaas aur stuck feel kar raha hai 😔💔. Main yahaan hu tere saath, aur mujhe lagta hai ki teri feelings sach mein valid hain, tu apne dil ki baat mujhse share kar sakta hai 🤗💕.
+
+Kab se aisa feel ho raha hai? Batao, main sun raha hu. 👂
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 100%):
+   Yaar, tu doctor ke paas jaane ki baat soch raha hai, yeh dikhata hai ki tu apne feelings ko seriously le raha hai aur help lena chahta hai 🤗💕. Mujhe lagta hai ki tu bohot udaas aur overwhelmed feel kar raha hai, aur main yahaan hu tere saath, tu apne dil ki baat mujhse share kar sakta hai 😔💔.
+
+Kya koi trigger hua jo yeh feeling laaya? 💭
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 100%):
+   Yaar, tune poocha "kya main theek ho jaunga", yeh sunke mujhe lagta hai ki tu bohot chinta aur udaasi mehsoos kar raha hai 😔💔. Main yahaan hu tere saath, aur mujhe lagta hai ki teri feelings sach mein valid hain, tu apne dil ki baat mujhse share kar sakta hai 🤗💕.
+
+Kisi se baat ki thi is baare mein? Ya main pehla hu? 🤗
+
+👤 You: 
+🟠 MindMate (Risk: MODERATE | sad 100%):
+   Apna khayal rakhna bestie! 🤗 Milte hain phir!
+
+👤 You: 
+🟢 MindMate (Risk: NORMAL | happy 75%):
+   Tu brave hai yar. Take care of yourself! 💛
+
+👤 You: 
+👋 Take care! Jab bhi baat karni ho, main yahi hu. 💙
